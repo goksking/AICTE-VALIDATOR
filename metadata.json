@@ -1,0 +1,6 @@
+{
+  "name": "AICTE Application Validation Engine (SIH26261)",
+  "description": "Zero-shot entity extraction, cross-document verification, and AICTE mathematical norms compliance engine for institutional approval applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
